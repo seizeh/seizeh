@@ -3,6 +3,11 @@
 **Flutter · Supabase**(PostgreSQL / RLS / Edge Functions)로
 동네 기반 반려동물 산책·돌봄 매칭 & 커뮤니티 앱을 1인 개발 중입니다.
 
+> 스키마 설계는 2026년 4월 말~5월에 먼저 했고, 그 산출물이
+> [pmdb 의 0001~0016 설계 문서](https://github.com/seizeh/pmdb)(약 4,000줄)입니다 —
+> 대응하는 마이그레이션 파일명이 `20260525…` 입니다.
+> 이 계정은 6월에 공개용으로 열었습니다.
+
 | 저장소 | 내용 |
 |---|---|
 | [pmdart](https://github.com/seizeh/pmdart) | Flutter 앱 — 스크린샷·아키텍처 다이어그램은 README 참고 |
